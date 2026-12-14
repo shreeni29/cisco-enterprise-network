@@ -22,7 +22,7 @@ A resilient, security-hardened enterprise network simulation built in **Cisco Pa
 | **Office A** | VLAN 30 (Wireless) | **10.10.30.0/24** | **10.10.30.254** (HSRP) |
 | **Office A** | VLAN 99 (Management) | **10.10.99.0/24** | **10.10.99.254** (HSRP) |
 | **Office B** | VLAN 10 / 20 / 30 / 99 | **10.20.{10,20,30,99}.0/24** | **10.20.x.254** (HSRP) |
-| **Campus Unused** | VLAN 999 (Blackhole) | Unrouted | Shutdown ports |
+| **Campus Unused** | VLAN 999 (Unused Ports) | Unrouted | Shutdown ports |
 | **Data Center (Leaf1)** | VLAN 100 (Core Services) | **10.30.100.0/24** | **10.30.100.1** |
 | **Data Center (Leaf2)** | VLAN 200 (Monitoring) | **10.30.200.0/24** | **10.30.200.1** |
 | **Data Center (Leaf3)** | VLAN 250 (Applications) | **10.30.250.0/24** | **10.30.250.1** |
